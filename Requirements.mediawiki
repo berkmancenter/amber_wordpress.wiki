@@ -1,0 +1,3 @@
+== Software Requirements==
+
+Amber is compatible with Wordpress version 4.0 and up.
