@@ -1,0 +1,19 @@
+__TOC__
+
+==Installing Amber==
+
+The most recent releases of Amber will be accessible through this page: https://github.com/berkmancenter/amber_wordpress/releases
+
+To install Amber, download the source code (either as a .zip file or a tar.gz file) of the most recent release. Unzip (or otherwise decompress) the file and rename the root directory (the name of the folder) to "amber". Re-compress the file. The source code should now be "amber.zip".
+
+In the Wordpress CMS, navigate Plugins -> Add New in the Adminstrator dashboard and click the "Add New" button. Follow the link to the page where you can upload a plugin in .zip format. Browse to the "amber.zip" file that you renamed and re-archived. Click "Install Now."
+
+Then, navigate back to the "Plugins" page, scroll down to "Amber," and select the "Activate" link next to the module name to make sure that Amber is enabled. The "Tools -> Amber Dashboard" and "Settings -> Amber Settings" options should now be available, and the module will be running in the background.
+
+==Disabling Amber==
+
+To disable Amber's functionality temporarily, you can visit Plugins and click the "Deactivate" link next to the name of the Amber plugin. This will prevent Amber from checking and capturing any new links, but will not delete any of the associated files with Amber. 
+
+==Uninstalling Amber==
+
+To disable Amber's functionality fully, you can visit Plugins, mark the checkbox next to the Amber plugin, select "Delete" from the "Bulk Actions" menu, and click "Apply Changes". This will delete the plugin and all of the associated files with Amber (including all previously captured sites).
