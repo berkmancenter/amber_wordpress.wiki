@@ -1,0 +1,30 @@
+== Known Issues and Limitations ==
+
+===Cookies===
+Cookies may cause slight issues for site administrators using Amber. When Amber stores the content of linked websites, it also stores the cookies at these websites. 
+
+Websites use cookies to track user behavior while on the site, enabling sites to store user data while the user navigates from page to page on the website (for example, cookies can record whether the user is logged in or not).
+
+Each time a user on the site accesses the stored version of a linked site instead of the live version, the linked site's cookies will be created but will be instead registered to the linking - instead of the linked - site. Browsers set limits on how many cookies can be registered to a single site, so should the user access large numbers (around 70+) of stored websites with cookies, the web browser may prohibit users from accessing any more stored sites. While this limitation is highly unlikely to affect t the site's visitors, the site administrator may encounter this issue when checking the cache quality of various sites.
+
+To solve this issue, you can delete the cookies your web browser has stored for your site. If you are unsure how to do delete cookies within your web browser for a particular site, we recommend the following short guides:
+*Chrome: https://support.google.com/chrome/answer/95647?hl=en 
+*Firefox: https://support.mozilla.org/en-US/kb/delete-cookies-remove-info-websites-stored#w_delete-cookies-for-a-single-site
+*Safari: http://support.apple.com/kb/ph11920
+*Internet Explorer: http://windows.microsoft.com/en-us/internet-explorer/delete-manage-cookies#ie=ie-11 
+
+===Phishing Warnings===
+Attempting to capture popular sites like facebook.com or paypal.com may trigger automatic phishing alerts from the visitor's browser. This occurs because browsers have been configured to automatically detect sites mimicking the HTML of high-profile sites, so Amber's captures of these sites may trigger warnings.
+
+Depending on how the site administrator has configured Amber, this may not affect visitors to your site. If captures are only served to the user when the original site is labeled as "Down," then the captures of Facebook or Paypal are unlikely to be accessible by the visitor, since these sites are rarely (if ever) down for long enough to be recorded as such.
+
+However, if the site administrator does wish to make captures of linked sites available at all times (regardless of site status), then a user attempting to access a capture and seeing a phishing warning may be confused. One way to avoid this issue would be to blacklist sites such as Facebook and Paypal from capture, as capturing such sites is likely unnecessary (due to near-constant availability).   
+
+===Safety and Security===
+Amber does not moderate which sites are captured. The site administrator should take caution to ensure that sites that would pose security threats to online visitors (for example phishing sites or download links to malware) are never linked to. We recommend that the site administrator should be just as vigilant in monitoring not only which sites are linked to via your website but also which sites are captured by Amber.
+
+===Content Behind a Login===
+Amber does not capture content that appears behind a login. For example, Amber will not capture a link to content in an online forum with members-only access.  In effect, any content that requires an additional step for access—whether it be logging in, or clicking a link somewhere else—will not be captured properly by Amber. 
+
+===Redirections===
+Amber’s treatment of site redirections will differ depending on the redirection mechanism used. If standard HTTP protocol is followed and a 301 or 302 is returned, then Amber will be able to capture the linked site’s contents properly. However, if the linked site relies on Javascript for user redirection, then Amber will likely be unable to properly capture site content.
