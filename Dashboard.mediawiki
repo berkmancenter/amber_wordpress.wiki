@@ -1,6 +1,6 @@
 The Amber summary dashboard offers summary statistics on the Amber module. This dashboard helps the site administrator monitor disk space usage, how many sites have been captured, and how many sites are in the queue for capture. The summary dashboard also offers the opportunity to trigger certain actions within the Amber module, such as deleting captures or creating new ones. 
 
-These features are accessible through the Configuration panel (Tools -> Available Tools -> Amber Dashboard).
+These features are accessible through the Configuration panel (Tools -> Amber Dashboard).
 
 ==Global Statistics==
 
