@@ -1,4 +1,21 @@
-### Help!
-If you have questions, concerns, or anything else, shoot us an email:
+# Getting started
+[Overview] (https://github.com/berkmancenter/amber_wordpress/wiki/Overview)
 
-[amber@cyber.law.harvard.edu] (mailto:amber@cyber.law.harvard.edu)
+[Requirements] (https://github.com/berkmancenter/amber_wordpress/wiki/Requirements)
+
+[Installation] (https://github.com/berkmancenter/amber_wordpress/wiki/Installation)
+
+# Customization
+[Default] (https://github.com/berkmancenter/amber_wordpress/wiki/Default)
+
+[Configuration] (https://github.com/berkmancenter/amber_wordpress/wiki/Configuration)
+
+[Dashboard] (https://github.com/berkmancenter/amber_wordpress/wiki/Dashboard)
+
+# Troubleshooting
+[Known Issues] (https://github.com/berkmancenter/amber_wordpress/wiki/Known-Issues)
+
+[FAQ] (https://github.com/berkmancenter/amber_wordpress/wiki/FAQ)
+
+### Help!
+If you need support, shoot us an email: [amber@cyber.law.harvard.edu] (mailto:amber@cyber.law.harvard.edu)
