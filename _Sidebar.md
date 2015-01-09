@@ -17,4 +17,4 @@
 
 [FAQ] (https://github.com/berkmancenter/amber_wordpress/wiki/FAQ)
 
-If you need support that's not covered on our Wiki, shoot us an email: [amber@cyber.law.harvard.edu] (mailto:amber@cyber.law.harvard.edu)
+Need help? If you can't find the answer on our Wiki, shoot us an email: [amber@cyber.law.harvard.edu] (mailto:amber@cyber.law.harvard.edu)
