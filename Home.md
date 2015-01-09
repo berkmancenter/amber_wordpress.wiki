@@ -18,6 +18,6 @@ Welcome to the user documentation wiki for the Amber WordPress plugin! Use the n
 ## Questions or concerns
 1. We've detailed our [Known Issues] (https://github.com/berkmancenter/amber_wordpress/wiki/Known-Issues) for Amber to answer common inquiries about cookies, phishing warnings, and redirects.
 
-1. See if we cover it yet on our [FAQ] (https://github.com/berkmancenter/amber_wordpress/wiki/FAQ) page. Our beta test is a work in progress, and we'll be updating that page regularly as inquiries come in.
+1. See if we cover it yet on our [Frequently Asked Questions] (https://github.com/berkmancenter/amber_wordpress/wiki/FAQ) page. Our beta test is a work in progress, and we'll be updating that page regularly as inquiries come in.
 
 1. Still stuck? Send an email to the Amber team at [amber@cyber.law.harvard.edu] (mailto:amber@cyber.law.harvard.edu) and we'll have our developers or project management team work you through it.
