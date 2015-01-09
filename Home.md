@@ -6,7 +6,7 @@ Welcome to the user documentation wiki for the Amber WordPress plugin! Use the n
 
 1. Also double-check the [Requirements] (https://github.com/berkmancenter/amber_wordpress/wiki/Requirements) list to make sure your WordPress version is up to snuff.
 
-1. Once you're ready to go, the [Installation](https://github.com/berkmancenter/amber_wordpress/wiki/Installation) guide will walk you through getting Amber up and running.
+1. Once you're ready to go, the [Installation] (https://github.com/berkmancenter/amber_wordpress/wiki/Installation) guide will walk you through getting Amber up and running.
 
 ## Dive a little deeper
 1. Once Amber is installed, familiarize yourself with the plugin's [Default] (https://github.com/berkmancenter/amber_wordpress/wiki/Default) settings.
@@ -18,6 +18,6 @@ Welcome to the user documentation wiki for the Amber WordPress plugin! Use the n
 ## Questions or concerns
 1. We've detailed our [Known Issues] (https://github.com/berkmancenter/amber_wordpress/wiki/Known-Issues) for Amber to answer common inquiries about cookies, phishing warnings, and redirects.
 
-1. See if we cover it yet on our [Troubleshooting] (https://github.com/berkmancenter/amber_wordpress/wiki/Troubleshooting) page. Our beta test is a work in progress, and we'll be updating that page regularly as inquiries come in.
+1. See if we cover it yet on our [FAQ] (https://github.com/berkmancenter/amber_wordpress/wiki/FAQ) page. Our beta test is a work in progress, and we'll be updating that page regularly as inquiries come in.
 
 1. Still stuck? Send an email to the Amber team at [amber@cyber.law.harvard.edu] (mailto:amber@cyber.law.harvard.edu) and we'll have our developers or project management team work you through it.
