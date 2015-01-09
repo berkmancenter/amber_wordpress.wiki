@@ -15,6 +15,6 @@
 # Troubleshooting
 [Known Issues] (https://github.com/berkmancenter/amber_wordpress/wiki/Known-Issues)
 
-[FAQ] (https://github.com/berkmancenter/amber_wordpress/wiki/FAQ)
+[Frequently Asked Questions] (https://github.com/berkmancenter/amber_wordpress/wiki/FAQ)
 
 **Need help?** If you can't find the answer on our Wiki, shoot us an email: [amber@cyber.law.harvard.edu] (mailto:amber@cyber.law.harvard.edu)
