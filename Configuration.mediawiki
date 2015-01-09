@@ -1,4 +1,4 @@
-The Amber content authoring panel provides the site administrator a number of options that controls how Amber captures content and it presents captured content to website visitors.  These features are accessible in the Configuration panel (Settings -> Amber Settings).
+The Amber content authoring panel provides the site administrator a number of options that controls how Amber captures content and it presents captured content to website visitors.  These features are accessible in the WordPress dashboard panel (Settings -> Amber Settings).
 
 ==Storage settings==
 
