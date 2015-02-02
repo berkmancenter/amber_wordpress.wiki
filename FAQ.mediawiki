@@ -8,4 +8,4 @@ You can do this in "Tools -> Amber Dashboard", by selecting "Scan content for li
 ===="Preserved pages are not displaying on my website upon hover or click.”====
 Under some circumstances, Amber is not able to automatically add certain information to your WordPress .htaccess file immediately after install. This results in preserved pages not displaying on your website.
 
-To fix this, go to the Permalinks page (.../wp-admin/options-permalink.php) and click "Save Changes" - this will force the new information to be written to disk, and Amber should begin to display preserved pages. This only needs to be done once.
+To fix this, go to Settings > Permalinks (.../wp-admin/options-permalink.php) and select a different Common Settings bubble than is already selected. Click "Save Changes" - this will force the new information to be written to disk, and Amber should begin to display preserved pages. This only needs to be done once. You can then immediately select the original Common Settings bubble that was chosen initially and click "Save Changes" once again--this will ensure that your Permalinks preferences (and URLs of your posts and pages) remain unchanged.
