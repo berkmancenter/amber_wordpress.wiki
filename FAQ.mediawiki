@@ -2,3 +2,10 @@
 In order to add links from old posts to the queue of links to check and capture, you must prompt Amber to scan all pre-existing content on your site. 
 
 You can do this in "Tools -> Amber Dashboard", by selecting "Scan content for links to preserve" and then "Preserve all new links".  This will scan all content published to date for any outgoing links to add to the queue.
+
+
+
+===="Preserved pages are not displaying on my website upon hover or click.”====
+Under some circumstances, Amber is not able to automatically add certain information to your WordPress .htaccess file immediately after install. This results in preserved pages not displaying on your website.
+
+To fix this, go to the Permalinks page (.../wp-admin/options-permalink.php) and click "Save Changes" - this will force the new information to be written to disk, and Amber should begin to display preserved pages. This only needs to be done once.
