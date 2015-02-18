@@ -22,3 +22,8 @@ If it is important that you preserve the URL in question, try increasing the lim
 
 ===== The link may have requested to not be scanned by web crawlers like Amber. =====
 If it is not a storage issue, the URL you are attempting preserve may have requested exclusion via the Robots Exclusion Protocol (http://www.robotstxt.org/robotstxt.html). This frequently-used protocol allows websites to communicate with web crawlers to request that certain pages, or entire websites, not be scanned by "robots" such as the one Google uses to index the web for its search engine. Amber takes a conservative approach and respects this protocol.
+
+==== "I just installed Amber, but there are no preserved links in my Amber Dashboard. How can I preserve links from my old posts?" ====
+Amber will not automatically preserve any previously-published links upon install; only newly-published links are preserved automatically. If you'd like to retroactively preserve such old links, you can do so by going to Tools > Amber Dashboard > "Scan content for links" and then "Preserve all new links". Your Amber Dashboard will eventually populate as Amber runs in the background.
+
+Keep in mind that if your website has a lot of content, this list can be larger than the amount of storage you've dedicated to Amber. If storage is a priority, you might want to be selective and comb through the Amber Dashboard to delete links that might be already rotted away to save space. You may also want to increase your default storage preferences (Settings > Amber Settings > Amber Storage) regarding "Maximum file size" and "Maximum disk usage."
