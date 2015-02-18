@@ -13,3 +13,12 @@ To fix this, go to Settings > Permalinks (.../wp-admin/options-permalink.php) an
 You can then immediately select the original Common Settings bubble that was chosen initially and click "Save Changes" once again--this will ensure that your Permalinks preferences (and URLs of your posts and pages) remain unchanged, while keeping the Amber fix.
 
 '''Note:''' If your Common Settings option was originally "Default" ("/?p=123"), this fix might not work once you change it back to Default. In this case, select "Custom Structure" and enter <code>/%post_id%/</code>, then click "Save Changes". This will not change the URLs of your posts and pages in any way.
+
+===="Why isn't Amber preserving some of my links? I'm getting a 'These links were not cached' message when I click 'Cache links now' on a new post or page. ====
+===== Your maximum size limit may be too low. =====
+If a URL cannot be preserved, it is possible that the page size exceeds the maximum file size preference you have established. Links to pages that exceed this size will not be preserved.
+
+If it is important that you preserve the URL in question, try increasing the limit. You can edit this by going to Settings > Amber Settings > Storage Settings and increasing the "Maximum file size (kB)" to a larger number.
+
+===== The link may have requested to not be scanned by web crawlers like Amber. =====
+If it is not a storage issue, the URL you are attempting preserve may have requested exclusion via the Robots Exclusion Protocol (http://www.robotstxt.org/robotstxt.html). This frequently-used protocol allows websites to communicate with web crawlers to request that certain pages, or entire websites, not be scanned by "robots" such as the one Google uses to index the web for its search engine. Amber takes a conservative approach and respects this protocol.
