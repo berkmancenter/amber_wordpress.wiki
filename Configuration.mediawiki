@@ -32,9 +32,9 @@ Updated captures will replace older captures, so disk space usage is not signifi
 ====Excluded sites====
 Amber allows you to exclude particular sites if needed, preventing Amber from preserving captures of these sites. You may wish to exclude sites that are reliably available (and therefore memory used storing a capture of such sites would be wasted). You may also wish to exclude sites that could pose security issues to site visitors, though excluding will only prevent Amber from storing caches, not from users accessing the site.  
 
-The easiest way to exclude sites is by typing in the domain names of sites of which you do not wish to preserve. For example, typing www.google.com will exclude links to www.example.com and example.com, in addition to any subdomain (e.g. www.test.example.com) or subdirectory of that domain (e.g www.example.com/test).
+The easiest way to exclude sites is by typing in the domain names of sites of which you do not wish to preserve. For example, typing <code>www.example.com</code> will exclude links to <code>www.example.com</code> and <code>example.com</code>, in addition to any subdomain (e.g. <code>www.test.example.com</code>) or subdirectory of that domain (e.g <code>www.example.com/test</code>).
 
-Amber also supports regular expressions. For example, you may choose to only exclude subdomains of a particular domain (e.g. *.example.com), or a particular subdirectory of a domain (e.g. www.example.com/test/*). We recommend https://regex101.com/ as a resource to generate and test syntax.
+Amber also supports regular expressions. For example, you may choose to only exclude subdomains of a particular domain (e.g. <code>*.example.com</code>), or a particular subdirectory of a domain (e.g. <code>www.example.com/test/*</code>). We recommend https://regex101.com/ as a resource to generate and test syntax.
 
 ====Excluded file formats====
 Amber also provides the option to excluded certain file types. You may do this by listing the particular mime-types < http://www.sitepoint.com/web-foundations/mime-types-complete-list/> you would like to exclude.
