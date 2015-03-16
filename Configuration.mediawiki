@@ -3,7 +3,7 @@ The Amber content authoring panel provides the site administrator a number of op
 ==Storage settings==
 
 ====Maximum file size====
-Limits on file size prevent Amber from storing linked content that will require too much memory, preventing any single site's contents from occupying all of the memory allocated to storing linked content. 
+Limits on file size prevent Amber from storing linked content that will require too much disk space, preventing any single site's contents from occupying all of the disk space allocated to storing linked content. 
 
 The default file size limit is 1000 kB, but you can increase or decrease this number to fit your needs. If your site often links to sites that display lots of images or other large files, you may wish to increase this number. Alternatively, if your site links to sites with minimal formatting and no images, you may want to decrease the file size limit.
 
@@ -15,7 +15,7 @@ Alternatively, if you feel like your maximum file size may be too high and that 
 You can then re-store all linked content (with file sizes less than your new limit) by selecting "Scan content for links to preserve" and then "Preserve all new links." 
 
 ====Maximum disk usage====
-This limits the total amount of memory that can be used for captures of linked websites. If your content typically contains many outgoing links, you may wish to increase the maximum disk usage. Alternatively, if you only have a limited amount of total space available (for both your own content and linked content) or if you don't typically link to many outgoing sites, you may want to decrease this number. You can monitor your space usage through Tools -> Amber Dashboard and adjust the amount of space allocated accordingly.  
+This limits the total amount of disk space that can be used for captures of linked websites. If your content typically contains many outgoing links, you may wish to increase the maximum disk usage. Alternatively, if you only have a limited amount of total space available (for both your own content and linked content) or if you don't typically link to many outgoing sites, you may want to decrease this number. You can monitor your space usage through Tools -> Amber Dashboard and adjust the amount of space allocated accordingly.  
 
 ====Storage location====
 A default filepath has been preset, but you may wish to store files at an alternate location. 
@@ -30,11 +30,11 @@ Which cache update strategy you select is entirely up to your goals for the Ambe
 Updated captures will replace older captures, so disk space usage is not significantly impacted by which update strategy is selected.  Note that if a site is initially up and later is taken down, the capture of the site will not be deleted. 
 
 ====Excluded sites====
-Amber allows you to exclude particular sites if needed, preventing Amber from preserving captures of these sites. You may wish to exclude sites that are reliably available (and therefore memory used storing a capture of such sites would be wasted). You may also wish to exclude sites that could pose security issues to site visitors, though excluding will only prevent Amber from storing caches, not from users accessing the site.  
+Amber allows you to exclude particular sites if needed, preventing Amber from preserving captures of these sites. You may wish to exclude sites that are reliably available (and therefore disk space used storing a capture of such sites would be wasted). You may also wish to exclude sites that could pose security issues to site visitors, though excluding will only prevent Amber from storing caches, not from users accessing the site.  
 
 The easiest way to exclude sites is by typing in the domain names of sites of which you do not wish to preserve. For example, typing <code>www.example.com</code> will exclude links to <code>www.example.com</code> and <code>example.com</code>, in addition to any subdomain (e.g. <code>www.test.example.com</code>) or subdirectory of that domain (e.g <code>www.example.com/test</code>).
 
-Amber also supports regular expressions. For example, you may choose to only exclude subdomains of a particular domain (e.g. <code>*.example.com</code>), or a particular subdirectory of a domain (e.g. <code>www.example.com/test/*</code>). We recommend https://regex101.com/ as a resource to generate and test syntax.
+Amber supports regular expressions. For example, you may choose to only exclude the subdomains of a particular domain (e.g. <code>.*example.com</code>), or a particular subdirectory of a domain (e.g. <code>www.example.com/test/*</code>). We recommend https://regex101.com/ as a resource to generate and test syntax.
 
 ====Excluded file formats====
 Amber also provides the option to excluded certain file types. You may do this by listing the particular mime-types < http://www.sitepoint.com/web-foundations/mime-types-complete-list/> you would like to exclude.
