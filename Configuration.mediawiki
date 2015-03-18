@@ -34,7 +34,9 @@ Amber allows you to exclude particular sites if needed, preventing Amber from pr
 
 The easiest way to exclude sites is by typing in the domain names of sites of which you do not wish to preserve. For example, typing <code>www.example.com</code> will exclude links to <code>www.example.com</code> and <code>example.com</code>, in addition to any subdomain (e.g. <code>www.test.example.com</code>) or subdirectory of that domain (e.g <code>www.example.com/test</code>).
 
-Amber supports regular expressions. For example, you may choose to only exclude the subdomains of a particular domain (e.g. <code>.*example.com</code>), or a particular subdirectory of a domain (e.g. <code>www.example.com/test/*</code>). We recommend https://regex101.com/ as a resource to generate and test syntax.
+Amber supports regular expressions. For example, you may choose to exclude the subdomains of a particular domain (e.g. <code>.*example.com</code>), or a particular subdirectory of a domain (e.g. <code>www.example.com/test/*</code>). We recommend https://regex101.com/ as a resource to generate and test syntax. 
+
+.*harvard.edu
 
 ====Excluded file formats====
 Amber also provides the option to excluded certain file types. You may do this by listing the particular mime-types < http://www.sitepoint.com/web-foundations/mime-types-complete-list/> you would like to exclude.
