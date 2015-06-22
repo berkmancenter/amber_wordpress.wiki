@@ -27,3 +27,6 @@ If it is not a storage issue, the URL you are attempting preserve may have reque
 Amber will not automatically preserve any previously-published links upon install. If you'd like to retroactively preserve such old links, you can do so by going to Tools > Amber Dashboard > "Scan content for links" and then "Preserve all new links". Your Amber Dashboard will eventually populate as Amber runs in the background. This only needs to be done once, as Amber will automatically preserve newly-published links.
 
 Keep in mind that if your website has a lot of content, this list can be larger than the amount of storage you've dedicated to Amber. If storage is a priority, you might want to be selective and comb through the Amber Dashboard to delete links that might be already rotted away to save space. You may also want to increase your default storage preferences (Settings > Amber Settings > Amber Storage) regarding "Maximum file size" and "Maximum disk usage."
+
+==== "Does preserving third-party content leave my WordPress installation vulnerable to XSS attacks?" ====
+No. The Amber plugin for WordPress serves all cached content to visitors through a sandboxed iframe. This prevents a a cross-site scripting (XSS) attack directly targeting an Amber user from using the system to gain control of the server.
