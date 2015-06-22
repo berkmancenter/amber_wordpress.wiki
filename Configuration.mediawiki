@@ -29,10 +29,10 @@ Which cache update strategy you select is entirely up to your goals for the Ambe
 
 Updated captures will replace older captures, so disk space usage is not significantly impacted by which update strategy is selected.  Note that if a site is initially up and later is taken down, the capture of the site will not be deleted. 
 
-====Excluded sites====
-Amber allows you to exclude particular sites if needed, preventing Amber from preserving captures of these sites. You may wish to exclude sites that are reliably available (and therefore disk space used storing a capture of such sites would be wasted). You may also wish to exclude sites that could pose security issues to site visitors, though excluding will only prevent Amber from storing caches, not from users accessing the site.  
+====Excluded URL patterns====
+Amber allows you to exclude particular websites or directories if needed, preventing Amber from preserving captures of these URLs. You may wish to exclude URLs that are reliably available (and therefore disk space used storing a capture of such sites would be wasted). You may also wish to exclude URLs that could pose security issues to site visitors, though excluding will only prevent Amber from storing caches, not from users accessing the site.  
 
-The easiest way to exclude sites is by typing in the domain names of sites of which you do not wish to preserve. For example, typing <code>www.example.com</code> will exclude links to <code>www.example.com</code> and <code>example.com</code>, in addition to any subdomain (e.g. <code>www.test.example.com</code>) or subdirectory of that domain (e.g <code>www.example.com/test</code>).
+The easiest way to exclude URLs is by typing in the domain names of sites of which you do not wish to preserve. For example, typing <code>www.example.com</code> will exclude links to <code>www.example.com</code> and <code>example.com</code>, in addition to any subdomain (e.g. <code>www.test.example.com</code>) or subdirectory of that domain (e.g <code>www.example.com/test</code>).
 
 Amber supports regular expressions. For example, you may choose to exclude the subdomains of a particular domain (e.g. <code>.*example.com</code>), or a particular subdirectory of a domain (e.g. <code>www.example.com/test/*</code>). We recommend https://regex101.com/ as a resource to generate and test syntax. 
 
