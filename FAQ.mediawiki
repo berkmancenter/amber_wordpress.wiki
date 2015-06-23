@@ -30,3 +30,6 @@ Keep in mind that if your website has a lot of content, this list can be larger 
 
 ==== "Does preserving third-party content leave my WordPress installation vulnerable to XSS attacks?" ====
 No. The Amber plugin for WordPress serves all cached content to visitors through a sandboxed iframe. This prevents a a cross-site scripting (XSS) attack directly targeting an Amber user from using the system to gain control of the server.
+
+===="How do I prevent a blog or website running Amber from preserving content I host?”====	
+Amber respects the Robots Exclusion Standard and does not preserve any web page that opts out of web crawling via this protocol. It also uses the user agent "Amber" when preserving web pages, which you can choose to disallow on your website. You can read a full overview at http://amberlink.org/fetcher/.
