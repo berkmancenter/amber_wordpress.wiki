@@ -23,6 +23,8 @@ However, if the site administrator does wish to make captures of linked sites av
 ===Safety and Security===
 Amber does not moderate which sites are captured. The site administrator should take caution to ensure that sites that would pose security threats to online visitors (for example phishing sites or download links to malware) are never linked to. We recommend that the site administrator should be just as vigilant in monitoring not only which sites are linked to via your website but also which sites are captured by Amber.
 
+To prevent cross-site scripting (XSS) attacks, the Amber plugin for WordPress serves all cached content to visitors through a sandboxed iframe.
+
 ===Content Behind a Login===
 Amber does not capture content that appears behind a login. For example, Amber will not capture a link to content in an online forum with members-only access.  In effect, any content that requires an additional step for access—whether it be logging in, or clicking a link somewhere else—will not be captured properly by Amber. 
 
