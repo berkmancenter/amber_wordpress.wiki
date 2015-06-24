@@ -36,8 +36,6 @@ The easiest way to exclude URLs is by typing in the domain names of sites of whi
 
 Amber supports regular expressions. For example, you may choose to exclude the subdomains of a particular domain (e.g. <code>.*example.com</code>), or a particular subdirectory of a domain (e.g. <code>www.example.com/test/*</code>). We recommend https://regex101.com/ as a resource to generate and test syntax. 
 
-.*harvard.edu
-
 ====Excluded file formats====
 Amber also provides the option to excluded certain file types. You may do this by listing the particular mime-types < http://www.sitepoint.com/web-foundations/mime-types-complete-list/> you would like to exclude.
 
