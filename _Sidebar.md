@@ -13,6 +13,8 @@
 [Dashboard] (https://github.com/berkmancenter/amber_wordpress/wiki/Dashboard)
 
 # Troubleshooting
+[Report feedback and bugs] (https://github.com/berkmancenter/amber_wordpress/wiki/Report-feedback-and-bugs)
+
 [Known Issues] (https://github.com/berkmancenter/amber_wordpress/wiki/Known-Issues)
 
 [Frequently Asked Questions] (https://github.com/berkmancenter/amber_wordpress/wiki/FAQ)
