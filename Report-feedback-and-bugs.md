@@ -1,4 +1,4 @@
-If you encounter any issues, the Berkman Center's developers want to know about it. We want to fix bugs, and we also want to hear user feedback. You have three options for reporting bugs and feedback:
+If you encounter any issues, the Berkman Center's developers want to know about it. We want to fix bugs and hear user feedback. You have three options for reporting bugs and leaving feedback:
 
 ### Via email  
 Contact us directly: amber@cyber.law.harvard.edu. Include a brief description of the issue you are having, and we'll get back to you.
