@@ -11,14 +11,14 @@ In the Wordpress CMS, navigate Plugins -> Add New in the Administrator dashboard
 Then, navigate back to the "Plugins" page, scroll down to "Amber," and select the "Activate" link next to the module name to make sure that Amber is enabled. The "Tools -> Amber Dashboard" and "Settings -> Amber Settings" options should now be available, and the module will be running in the background.
 
 ==== Already have Amber installed? ====
-
-To upgrade to the most recent release, you must do so manually via the WordPress filesystem. Because Amber is not yet in the WordPress Plugin Directory, you must do this using FTP or an equivalent.
+Because Amber is not yet in the WordPress Plugin Directory, you can only upgrade to the most recent release manually via the WordPress filesystem:
 
 # Deactivate the Amber plugin using the WordPress control panel (Plugins > Installed Plugins).
 # Download the most recent release from https://github.com/berkmancenter/amber_wordpress/archive/master.zip. Unzip (or otherwise decompress) the file.
 # Copy the new files into wp-content/plugins/amber, overwriting the existing files.
 # Activate the plugin using the WordPress control panel (Plugins > Installed Plugins).
 
+You can access the WordPress file system by using an FTP/SFTP client or the file manager provided in your hosting service's control panel. Refer to the WordPress [https://codex.wordpress.org/FTP_Clients FTP|Client documentation] for more information.
 ==Disabling Amber==
 
 To disable Amber's functionality temporarily, you can visit Plugins and click the "Deactivate" link next to the name of the Amber plugin. This will prevent Amber from checking and capturing any new links, but will not delete any of the associated files with Amber. 
