@@ -12,7 +12,8 @@ Then, navigate back to the "Plugins" page, scroll down to "Amber," and select th
 
 ==== Already have Amber installed? ====
 
-To upgrade to the most recent release, you must have access to your FTP:
+To upgrade to the most recent release, you must do so manually via the WordPress filesystem. Because Amber is not yet in the WordPress Plugin Directory, you must do this using FTP or an equivalent.
+
 # Deactivate the Amber plugin using the WordPress control panel (Plugins > Installed Plugins).
 # Download the most recent release from https://github.com/berkmancenter/amber_wordpress/archive/master.zip. Unzip (or otherwise decompress) the file.
 # Copy the new files into wp-content/plugins/amber, overwriting the existing files.
