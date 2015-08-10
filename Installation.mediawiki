@@ -13,10 +13,10 @@ Then, navigate back to the "Plugins" page, scroll down to "Amber," and select th
 ==== Already have Amber installed? ====
 
 To upgrade to the most recent release, you must have access to your FTP:
-# Deactivate the Amber plugin (Plugins > Installed Plugins)
-# Download the the plugin from https://github.com/berkmancenter/amber_wordpress/archive/master.zip. Unzip (or otherwise decompress) the file. Inside the file "amber_wordpress-master" there is another file named "amber." Re-compress the file named "amber". The source code should now be "amber.zip".
-# Copy the new files into wp-content/plugins/amber, overwriting the existing files
-# Activate the plugin using the Wordpress control panel
+# Deactivate the Amber plugin using the WordPress control panel (Plugins > Installed Plugins).
+# Download the most recent release from https://github.com/berkmancenter/amber_wordpress/archive/master.zip. Unzip (or otherwise decompress) the file.
+# Copy the new files into wp-content/plugins/amber, overwriting the existing files.
+# Activate the plugin using the WordPress control panel (Plugins > Installed Plugins).
 
 ==Disabling Amber==
 
