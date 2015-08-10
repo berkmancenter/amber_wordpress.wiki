@@ -4,11 +4,19 @@ __TOC__
 
 The most recent releases of Amber will be accessible through this page: https://github.com/berkmancenter/amber_wordpress/releases
 
-To install Amber, download the source code (either as a .zip file or a tar.gz file) of the most recent release. Unzip (or otherwise decompress) the file. Inside the file "amber_wordpress-master" there is another file named "amber." Re-compress the file named "amber". The source code should now be "amber.zip".
+To install Amber, download the source code of the most recent release. Unzip (or otherwise decompress) the file. Inside the file "amber_wordpress-master" there is another file named "amber." Re-compress the file named "amber". The source code should now be "amber.zip".
 
 In the Wordpress CMS, navigate Plugins -> Add New in the Administrator dashboard and click the "Add New" button. Follow the link to the page where you can upload a plugin in .zip format. Browse to the "amber.zip" file that you renamed and re-archived. Click "Install Now."
 
 Then, navigate back to the "Plugins" page, scroll down to "Amber," and select the "Activate" link next to the module name to make sure that Amber is enabled. The "Tools -> Amber Dashboard" and "Settings -> Amber Settings" options should now be available, and the module will be running in the background.
+
+==== Already have Amber installed? ====
+
+To upgrade to the most recent release, you must have access to your FTP:
+# Deactivate the Amber plugin (Plugins > Installed Plugins)
+# Download the the plugin from https://github.com/berkmancenter/amber_wordpress/archive/master.zip. Unzip (or otherwise decompress) the file. Inside the file "amber_wordpress-master" there is another file named "amber." Re-compress the file named "amber". The source code should now be "amber.zip".
+# Copy the new files into wp-content/plugins/amber, overwriting the existing files
+# Activate the plugin using the Wordpress control panel
 
 ==Disabling Amber==
 
