@@ -18,7 +18,7 @@ Because Amber is not yet in the WordPress Plugin Directory, you can only upgrade
 # Copy the new files into the '''wp-content/plugins/amber''' directory, overwriting the existing files.
 # Activate the plugin using the WordPress control panel (Plugins > Installed Plugins).
 
-Updating the Amber plugin in this manner will retain all previous content and user preferences.
+Updating the Amber plugin in this manner will retain all stored content and user preferences.
 
 You can access the WordPress file system by using an FTP/SFTP client or the file manager provided in your hosting service's control panel. Refer to the WordPress [https://codex.wordpress.org/FTP_Clients FTP Client documentation] for more information.
 
