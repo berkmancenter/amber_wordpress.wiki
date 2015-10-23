@@ -22,8 +22,8 @@ Updating the Amber plugin in this manner will retain all stored content and user
 
 ==Disabling Amber==
 
-To disable Amber's functionality temporarily, you can visit Plugins and click the "Deactivate" link next to the name of the Amber plugin. This will prevent Amber from checking and capturing any new links, but will not delete any of the associated files with Amber. 
+To disable Amber's functionality temporarily, you can visit Plugins and click the "Deactivate" link next to the name of the Amber plugin. This will prevent Amber from checking and taking a snapshot of any new links, but will not delete any of the associated files with Amber. 
 
 ==Uninstalling Amber==
 
-To disable Amber's functionality fully, you can visit Plugins, mark the checkbox next to the Amber plugin, select "Delete" from the "Bulk Actions" menu, and click "Apply Changes". This will delete the plugin and all of the associated files with Amber (including all previously captured sites).
+To disable Amber's functionality fully, you can visit Plugins, mark the checkbox next to the Amber plugin, select "Delete" from the "Bulk Actions" menu, and click "Apply Changes". This will delete the plugin and all of the associated files with Amber (including all previously snapshotted sites).
