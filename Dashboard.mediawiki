@@ -11,7 +11,7 @@ Selecting this option will eliminate all stored snapshots from file. This is not
 Amber can check all published pages and posts for links to snapshot and store. Clicking this button will scan all published content for outgoing links and add these links to the queue of future links to snapshot.
 
 ===Preserve all new links===
-If the site administrator wishes to begin the snapshot and storage process instead of waiting for the process to automatically begin at a later time. Clicking this button will immediately begin the process of capturing all links in the queue to snapshot. 
+If the site administrator wishes to begin the snapshot and storage process instead of waiting for the process to automatically begin at a later time. Clicking this button will immediately begin the process of taking a snapshot of all links in the queue to snapshot. 
 
 ===Export list of cached pages===
 This allows you to export and download a file containing all information shown the detailed view of the Amber dashboard. This CSV file includes site-by-site information about whether or not a site is available, the date of the last check, the date of the most recent snapshot, the file size of the snapshot, the time stamp of the last view of the snapshot, total views, and any additional notes.
