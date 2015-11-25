@@ -3,7 +3,7 @@ __TOC__
 ==Installing Amber==
 
 === WordPress Plugin Directory===
-We're planning to make Amber available via the official [https://wordpress.org/plugins/ WordPress plugin directory] within the next few months. For now, though manually is your best bet.
+We're planning to make Amber available via the official [https://wordpress.org/plugins/ WordPress plugin directory] within the next few months. For now, though, manually is your best bet.
 
 ===Manually===
 The most recent stable release of Amber is be accessible as this file: https://github.com/berkmancenter/amber_wordpress/archive/master.zip
