@@ -1,45 +1,51 @@
-The Amber content authoring panel provides the site administrator a number of options that controls how Amber snapshots content and it presents snapshotted content to website visitors.  These features are accessible via the WordPress dashboard panel (Settings -> Amber Settings).
+The Amber content authoring panel provides the site administrator a number of options that controls how Amber snapshots content and it presents snapshotted content to website visitors.  These features are accessible from the WordPress panel (via "Settings -> Amber Settings").
 
 ==Storage settings==
 
 ====Maximum file size====
-Limits on file size prevent Amber from storing linked content that will require too much disk space, preventing any single site's contents from occupying all of the disk space allocated to storing linked content. 
+'''What it does:''' Limits on file size prevent Amber from storing linked content that will require too much disk space, preventing any single linked URL's contents from occupying all of the disk space allocated to storing linked content. 
 
-The default file size limit is 1000 kB, but you can increase or decrease this number to fit your needs. If your site often links to sites that display lots of images or other large files, you may wish to increase this number. Alternatively, if your site links to sites with minimal formatting and no images, you may want to decrease the file size limit.
+''' Configuration: ''' The default file size limit is 1000 kB, but you can increase or decrease this number to fit your needs. If your site often links to web pages that display lots of images or other large files, you may wish to increase this number. Alternatively, if your site links to web pages with minimal formatting and no images, you may want to decrease the file size limit.
 
-If you are unsure as to the best file size limit for your set, you can gauge your needs  by viewing the sites that failed to cache (Tools -> Amber Dashboard -> Export list of cached pages). If you find that Amber has designated certain sites as too large that you would have otherwise wished to store, you should increase the file size limit.
+If you are unsure as to the best file size limit for your website, you can gauge your needs by viewing the linked URLs that failed to snapshot (via "Tools -> Amber Dashboard -> Export list of preserved pages"). If you find that Amber has designated certain URLs as too large that you would have otherwise wished to store, you should increase the file size limit.
 
-Alternatively, if you feel like your maximum file size may be too high and that you're caching sites that are too large, you can visit Tools -> Amber Dashboard to see "Disk Space Used." If the amount of disk space used is too high, you can decrease the maximum file size to prevent the future storage of large files. Note that decreasing the max file size will have no effect on the existing stored files. There are two options to manually delete these files:
-#Visit Tools -> Amber Dashboard -> Detail, hover over the selected file, and select the "Delete" option beside each individual file you wish to delete.
-#Or, you can visit Tools -> Amber Dashboard and click "Delete all snapshots," which will delete all stored files.
-You can then re-store all linked content (with file sizes less than your new limit) by selecting "Scan content for links to preserve" and then "Preserve all new links." 
+Alternatively, if you feel like your maximum file size may be too high and that you're preserving sites that are too large, you can visit Tools -> Amber Dashboard to see "Disk Space Used." If the amount of disk space used is too high, you can decrease the maximum file size to prevent the future storage of large files. Note that decreasing the max file size will have no effect on the existing stored files. There are two options to manually delete these files:
+#Visit "Tools -> Amber Dashboard -> Detail," hover over the selected file, and select the "Delete" option beside each individual file you wish to delete.
+#To delete all stored files at once, visit "Tools -> Amber Dashboard" and click "Delete all snapshots."
+You can then re-store all linked content (with file sizes less than your new limit) by selecting "Scan content for links to preserve" and then "Preserve all new links."
+
+Maximum file size configuration only applies to snapshots stored locally, and not to snapshots stored with the Internet Archive, Perma.cc, or Amazon S3 backends.
 
 ====Maximum disk usage====
-This limits the total amount of disk space that can be used for snapshots of linked websites. If your content typically contains many outgoing links, you may wish to increase the maximum disk usage. Alternatively, if you only have a limited amount of total space available (for both your own content and linked content) or if you don't typically link to many outgoing sites, you may want to decrease this number. You can monitor your space usage through Tools -> Amber Dashboard and adjust the amount of space allocated accordingly.  
+'''What it does:'''  Limits the total amount of disk space that can be used for snapshots of linked websites.
+
+''' Configuration: ''' The default disk usage limit is also 1000 kB. If your website's content typically contains many outgoing links, you should increase the maximum disk usage. You can monitor your space usage from "Tools -> Amber Dashboard" and adjust the amount of space allocated accordingly.  
 
 ====Storage location====
-A default filepath has been preset, but you may wish to store files at an alternate location. 
+'''What it does:''' Identifies the file path to the location where snapshots are stored on disk, relative to the uploads directory.
 
-If storage location is changed, all files are copied from the old location to the new one, and then removed. If the copy cannot complete successfully, updating the storage location fails, and an error message will be posted
+''' Configuration: ''' A default path has been preset, but you may wish to store files at an alternate location.  If the storage location is changed, all files are copied from the old location to the new one, and then removed. If the copy cannot complete successfully, an error message will be posted
 
 ====Update strategy for snapshots====
-This option allows the user to determine whether or not snapshots of linked sites should be updated periodically. The default option is to update the snapshots periodically. 
+'''What it does:''' Allows the user to determine whether or not snapshots of linked sites should be updated periodically. The default option is to update the snapshots periodically. 
 
-Which cache update strategy you select is entirely up to your goals for the Amber module. For example, a fact checking organization's content may rely on a reference to the original snapshot of the site, in which case "Do not update" should be selected.
+''' Configuration: ''' Which snapshot update strategy you select is entirely up to your goals for the Amber module. For example, a fact checking organization's content may rely on a reference to the original snapshot of the site, in which case "Do not update" should be selected.
 
 Updated snapshots will replace older snapshots, so disk space usage is not significantly impacted by which update strategy is selected.  Note that if a site is initially up and later is taken down, the snapshot of the site will not be deleted. 
 
 ====Excluded URL patterns====
-Amber allows you to exclude particular websites or directories if needed, preventing Amber from preserving snapshots of these URLs. You may wish to exclude URLs that are reliably available (and therefore disk space used storing a snapshot of such sites would be wasted). You may also wish to exclude URLs that could pose security issues to site visitors, though excluding will only prevent Amber from storing caches, not from users accessing the site.  
+'''What it does:'''  Allows you to exclude particular websites or directories if needed, preventing Amber from preserving snapshots of these URLs.
+
+''' Configuration: ''' You may wish to exclude URLs that are reliably available (and therefore disk space used storing a snapshot of such sites would be wasted). You may also wish to exclude URLs that could pose security issues to site visitors, though excluding will only prevent Amber from storing snapshots, not from users accessing the site.  
 
 The easiest way to exclude URLs is by typing in the domain names of sites of which you do not wish to preserve. For example, typing <code>www.example.com</code> will exclude links to <code>www.example.com</code> and <code>example.com</code>, in addition to any subdomain (e.g. <code>www.test.example.com</code>) or subdirectory of that domain (e.g <code>www.example.com/test</code>).
 
 Amber supports regular expressions. For example, you may choose to exclude the subdomains of a particular domain (e.g. <code>.*example.com</code>), or a particular subdirectory of a domain (e.g. <code>www.example.com/test/*</code>). We recommend https://regex101.com/ as a resource to generate and test syntax. 
 
 ====Excluded file formats====
-Amber also provides the option to excluded certain file types. You may do this by listing the particular mime-types < http://www.sitepoint.com/web-foundations/mime-types-complete-list/> you would like to exclude.
+'''What it does:''' Provides the option to excluded certain file types.
 
-For example, to prevent Amber from storing links to PDF downloads, type "pdf" in excluded file type input field. You can use this feature to prevent Amber from taking a snapshot of various file types, ranging from PDFs to executable files, that may result in large files or that can endanger the safety of your visitors.   
+'''Configuration:'''  You may do this by listing the particular [http://www.sitepoint.com/web-foundations/mime-types-complete-list/ mime-types] you would like to exclude. For example, to prevent Amber from storing links to PDF downloads, type "pdf" in excluded file type input field. You can use this feature to prevent Amber from taking a snapshot of various file types, ranging from PDFs to executable files, that may result in large files or that can endanger the safety of your visitors.   
 
 ==Amber Delivery==
 
@@ -77,7 +83,7 @@ Amber provides three options to determine how visitors to your site are presente
 
 :This is the most aggressive option. If displayed, visitors must interact with this window in order to proceed to the site. Popups are typically intended to grab the user's full attention and to acknowledge the content present in them, in particular when critical confirmation from the user is required.
 
-;Link to Cache
+;Link to Snapshot
 :When a visitor clicks a link to an unavailable site, they will be sent directly to the snapshotted version. Selecting this option does not give the user a choice of whether or not to see the live site or the snapshot.
 
 
