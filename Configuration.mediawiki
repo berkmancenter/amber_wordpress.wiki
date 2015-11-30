@@ -2,6 +2,30 @@ The Amber content authoring panel provides the site administrator a number of op
 
 ==Storage settings==
 
+====Backend options====
+Amber can store snapshots locally, in your WordPress website's storage space. If you prefer, you can store snapshots in an alternative backend. At this time, Amber can be easily configured to store snapshots using the following services: [https://perma.cc Perma.cc], the [https://archive.org Internet Archive], and [https://aws.amazon.com/s3/ Amazon Web Services (Amazon S3)].
+
+===== Local [Default] =====
+By default, Amber will store all snapshots locally in your website's storage space. You can configure file size and disk usage limitations, customize the storage directory within your WordPress installation, and exclude particular URL patterns and file formats. 
+
+===== Perma.cc =====
+Users with a [https://perma.cc Perma.cc] account may use the service to store snapshots. Perma.cc helps scholars, courts and others create web citation links that will never break. It is developed and maintained by the Harvard Law School Library in conjunction with university law libraries across the country and other organizations in the “forever” business.
+
+If you have a Perma.cc account, you can generate an API key by visiting the [https://perma.cc/settings/tools Perma Dashboard (Settings > Tools)].
+
+===== Internet Archive ===== 
+Amber can store snapshots directly in the Internet Archive, making them accessible immediately via the [https://archive.org/web/ Wayback Machine.] No special configuration or API key needed to store snapshots using the Internet Archive; if this backend is selected, you're good to go!
+
+===== Amazon S3 ===== 
+Users may configure an Amazon S3 account and to remotely store and manage snapshots. Visit [http://docs.aws.amazon.com/general/latest/gr/managing-aws-access-keys.html Managing Access Keys for your AWS Account] for instructions to generate an access key and secret access key. You also must establish an [http://docs.aws.amazon.com/AmazonS3/latest/dev/UsingBucket.html S3 Bucket] where snapshots will be stored.
+
+Unless you are an advanced user, we recommend leaving the default S3 Region setting as <code>us-east-1</code>. View the [http://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region Amazon S3 endpoints table] for more information on S3 regions. 
+
+====Included post types====
+'''What it does:''' Allows the preservation of snapshots from particular [https://codex.wordpress.org/Post_Types WordPress post types].
+
+''' Configuration: ''' By default, Amber will preserve links on all posts and pages. If you have created [https://codex.wordpress.org/Post_Types#Custom_Post_Types custom post types], you may select from these additional post types in the selection list.
+
 ====Maximum file size====
 '''What it does:''' Limits on file size prevent Amber from storing linked content that will require too much disk space, preventing any single linked URL's contents from occupying all of the disk space allocated to storing linked content. 
 
