@@ -1,9 +1,8 @@
+===Preserving snapshots===
 ===="I just installed Amber, but it is only snapshotting links in new posts.”====	
 In order to add links from old posts to the queue of links to check and snapshot, you must prompt Amber to scan all pre-existing content on your site. 
 
 You can do this in "Tools -> Amber Dashboard", by selecting "Scan content for links to preserve" and then "Preserve all new links".  This will scan all content published to date for any outgoing links to add to the queue.
-
-
 
 ===="Preserved pages are not displaying on my website upon hover or click.”====
 Under some circumstances, Amber is not able to automatically add certain information to your WordPress .htaccess file immediately after install. This results in preserved pages not displaying on your website.
@@ -15,21 +14,25 @@ You can then immediately select the original Common Settings bubble that was cho
 '''Note:''' If your Common Settings option was originally "Default" ("/?p=123"), this fix might not work once you change it back to Default. In this case, select "Custom Structure" and enter <code>/%post_id%/</code>, then click "Save Changes". This will not change the URLs of your posts and pages in any way.
 
 ===="Why isn't Amber preserving some of my links? I'm getting a 'These links were not cached' message when I click 'Cache links now' on a new post or page. ====
-===== Your maximum size limit may be too low. =====
-If a URL cannot be preserved, it is possible that the page size exceeds the maximum file size preference you have established. Links to pages that exceed this size will not be preserved.
+'''Your maximum size limit may be too low.''' If a URL cannot be preserved, it is possible that the page size exceeds the maximum file size preference you have established. Links to pages that exceed this size will not be preserved. If it is important that you preserve the URL in question, try increasing the limit. You can edit this by going to Settings > Amber Settings > Storage Settings and increasing the "Maximum file size (kB)" to a larger number.
 
-If it is important that you preserve the URL in question, try increasing the limit. You can edit this by going to Settings > Amber Settings > Storage Settings and increasing the "Maximum file size (kB)" to a larger number.
-
-===== The link may have requested to not be scanned by web crawlers like Amber. =====
-If it is not a storage issue, the URL you are attempting preserve may have requested exclusion via the Robots Exclusion Protocol (http://www.robotstxt.org/robotstxt.html). This frequently-used protocol allows websites to communicate with web crawlers to request that certain pages, or entire websites, not be scanned by "robots" such as the one Google uses to index the web for its search engine. Amber takes a conservative approach and respects this protocol.
+'''The link may have requested to not be scanned by web crawlers like Amber.''' If it is not a storage issue, the URL you are attempting preserve may have requested exclusion via the Robots Exclusion Protocol (http://www.robotstxt.org/robotstxt.html). This frequently-used protocol allows websites to communicate with web crawlers to request that certain pages, or entire websites, not be scanned by "robots" such as the one Google uses to index the web for its search engine. Amber takes a conservative approach and respects this protocol.
 
 ==== "I just installed Amber, but there are no preserved links in my Amber Dashboard. How can I preserve links from my old posts?" ====
 Amber will not automatically preserve any previously-published links upon install. If you'd like to retroactively preserve such old links, you can do so by going to Tools > Amber Dashboard > "Scan content for links" and then "Preserve all new links". Your Amber Dashboard will eventually populate as Amber runs in the background. This only needs to be done once, as Amber will automatically preserve newly-published links.
 
 Keep in mind that if your website has a lot of content, this list can be larger than the amount of storage you've dedicated to Amber. If storage is a priority, you might want to be selective and comb through the Amber Dashboard to delete links that might be already rotted away to save space. You may also want to increase your default storage preferences (Settings > Amber Settings > Amber Storage) regarding "Maximum file size" and "Maximum disk usage."
 
+===Security and fair use===
 ==== "Does preserving third-party content leave my WordPress installation vulnerable to XSS attacks?" ====
 No. The Amber plugin for WordPress serves all cached content to visitors through a sandboxed iframe. This prevents a cross-site scripting (XSS) attack directly targeting an Amber user from using the system to gain control of the server.
 
-===="How do I prevent a blog or website running Amber from preserving content I host?”====	
+==== "What are some legal issues I should be aware of when using Amber?" ==== 
+Those who copy third-party content should always be aware of copyright issues. This is no different when it comes to using Amber. When you use Amber, you are preserving the copyrighted content of other publishers. Many uses of Amber - linking to and preserving a webpage for purposes of criticism, comment, news reporting, teaching, scholarship, or research -- likely constitute fair use under United States law and thus do not infringe on copyrights. However, users of Amber should be aware that fair use rights vary significantly in different countries around the world. In addition, there are limits to fair use.
+
+For a helpful guide on fair use, please visit the [http://www.dmlp.org/legal-guide/fair-use Digital Media Law Project].
+
+For additional information on intellectual property issues that concern bloggers, please visit the [https://www.eff.org/issues/bloggers/legal/liability/IP Electronic Frontier Foundation].
+
+==== "Can websites opt-out of having their webpages preserved through Amber?" ====
 Amber respects the Robots Exclusion Standard and does not preserve any web page that opts out of web crawling via this protocol. It also uses the user agent "Amber" when preserving web pages, which you can choose to disallow on your website. You can read a full overview at http://amberlink.org/fetcher/.
