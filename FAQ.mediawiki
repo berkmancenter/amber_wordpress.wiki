@@ -35,6 +35,16 @@ RewriteRule ^^.*amber/logcacheview?(.*)/?$ //wp-admin/admin-ajax.php?action=ambe
 RewriteRule ^^.*amber/status?(.*)/?$ //wp-admin/admin-ajax.php?action=amber_status&$1 [QSA,L]
 RewriteRule ^^.*amber/memento?(.*)/?$ //wp-admin/admin-ajax.php?action=amber_memento&$1 [QSA,L]</pre>
 
+===Viewing snapshots===
+==== I see a 404 error when trying to view a snapshot. ====
+Under some circumstances, Amber is not able to automatically add certain information to your WordPress .htaccess file immediately after install. This results in 404 error being displayed when you try to view a snapshot.
+
+To fix this, go to Settings > Permalinks (.../wp-admin/options-permalink.php) and select a different Common Settings bubble than is already selected. Click "Save Changes" - this will force the new information to be written to disk, and Amber should begin to display preserved pages. This only needs to be done once.
+
+You can then immediately select the original Common Settings bubble that was chosen initially and click "Save Changes" once again--this will ensure that your Permalinks preferences (and URLs of your posts and pages) remain unchanged, while keeping the Amber fix.
+
+'''Note:''' If your Common Settings option was originally "Default" ("/?p=123"), this fix might not work once you change it back to Default. In this case, select "Custom Structure" and enter <code>/%post_id%/</code>, then click "Save Changes". This will not change the URLs of your posts and pages in any way.
+
 ===Security and fair use===
 ==== "Does preserving third-party content leave my WordPress installation vulnerable to XSS attacks?" ====
 No. The Amber plugin for WordPress serves all snapshots to visitors through a sandboxed iframe. This prevents a cross-site scripting (XSS) attack directly targeting an Amber user from using the system to gain control of the server.
