@@ -30,3 +30,8 @@ Amber does not snapshot content that appears behind a login. For example, Amber 
 
 ===Redirections===
 Amber’s treatment of site redirections will differ depending on the redirection mechanism used. If standard HTTP protocol is followed and a 301 or 302 is returned, then Amber will be able to snapshot the linked site’s contents properly. However, if the linked site relies on Javascript for user redirection, then Amber will likely be unable to properly snapshot site content.
+
+===PHP 5.2 and older===
+Amber is only compatible with PHP 5.3 and higher. If your WordPress install is running an older version of PHP, Amber will fail upon install.
+
+At this time, we are only able to support the current version of languages. However, we plan to release an update which will allow Amber to work on WordPress installs which run some older versions of PHP. 
