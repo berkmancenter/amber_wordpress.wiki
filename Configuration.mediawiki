@@ -13,6 +13,7 @@ Users with a [https://perma.cc Perma.cc] account may use the service to store sn
 
 If you have a Perma.cc account, you can generate an API key by visiting the [https://perma.cc/settings/tools Perma Dashboard (Settings > Tools)].
 
+''Important Perma.cc restriction: By default, individual Perma.cc users are only allowed to preserve up to 10 records month. The ability to preserve unlimited links with Perma.cc only exists for users registered with a sponsoring library, academic journal, court, or other government organization. If you want to preserve unlimited records with Perma.cc, encourage your organization to [https://perma.cc/sign-up sign up for free] as a sponsoring library, academic journal, court, or government organization.''
 ===== Internet Archive ===== 
 Amber can store snapshots directly in the Internet Archive, making them accessible immediately via the [https://archive.org/web/ Wayback Machine.] No special configuration or API key needed to store snapshots using the Internet Archive; if this backend is selected, you're good to go!
 
