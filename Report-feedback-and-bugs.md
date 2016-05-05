@@ -5,3 +5,5 @@ Have a Github account? Awesome. Create an issue in the repo, and you'll automati
 
 ### Via web form  
 No Github account? No problem. Report a bug or feedback to our team instantly: http://feedback.amberlink.org. Include a brief description of the issue you are having.
+
+If you use the web form, note that we won’t be able to follow up with you directly. So if that’s important to you, leave contact information in your submission.
